@@ -4,7 +4,7 @@
 // How to add a photo:
 //   1. Copy the file into your project's  public/images/  folder.
 //   2. Add a line below. `file` is the file name inside public/images/, for example 'sunrise.webp'.
-//      (A file in a sub-folder is written like 'views/sunrise.webp'. A file elsewhere in public/ starts with a slash, like '/hero.jpeg'.)
+//      (A file in a sub-folder is written like 'views/sunrise.webp'. A file elsewhere in public/ starts with a slash, like '/hero.webp'.)
 //   3. Deploy.
 //
 // The order here is the order on the site, so put your strongest photos first.
@@ -22,7 +22,7 @@ export const VIEWS: View[] = [
   { file: 'windowview.webp', caption: 'Straight from your window', tag: 'Views' },
   { file: 'pokhara.webp', caption: 'Pokhara below', tag: 'Views' },
   { file: 'surrounding.webp', caption: 'Green all around', tag: 'Views' },
-
+  
   // Guests
   { file: 'guest.webp', caption: 'Picture with guest', tag: 'Guests'},
   { file: 'guest1.webp', caption: 'Picture with guest', tag: 'Guests'},
@@ -33,7 +33,7 @@ export const VIEWS: View[] = [
   { file: 'guest6.webp', caption: 'Picture with guest', tag: 'Guests'},
   { file: 'guest7.webp', caption: 'Picture with guest', tag: 'Guests'},
   { file: 'guest8.webp', caption: 'Picture with guest', tag: 'Guests'},
-
+  
   // Village and countryside
   { file: 'terracefields.webp', caption: 'Terraced fields', tag: 'Village' },
   { file: 'villageview.webp', caption: 'The village from above', tag: 'Village' },
@@ -51,7 +51,7 @@ export const VIEWS: View[] = [
   { file: 'swing.webp', caption: 'The swing', tag: 'Property' },
   { file: 'terracefields.webp', caption: 'Terraced fields', tag: 'Property' },
   { file: 'villageview.webp', caption: 'The village from above', tag: 'Property' },
-
+  
     // Rooms
   { file: 'bed.webp', caption: 'Comfortable beds', tag: 'Rooms' },
   { file: 'bed1.webp', caption: 'Rest easy after a day outdoors', tag: 'Rooms' },
